@@ -26,7 +26,7 @@
 >Output:
 >>b73_core_genes.txt
 
-## 3 identify endosperm teM genes
+## 3 identify endo teM genes
 >Input files:
 >>b73.all.6_38.txt, generated from 01.1_calculat_TPM.R
 
@@ -36,7 +36,7 @@
 >3. core genes
 >
 >Output:
->>endosperm_teM_genes.txt
+>>endo_teM_genes.txt
 
 ## 4 identify flank-methylated endosperm genes (FMEGs)
 >Inpute files:
@@ -53,7 +53,7 @@
 >Output:
 >>B73_MEGS_FMEGS.txt
 
-## 5 identify endosperm specific genes
+## 5 identify endosperm genes
 >Input files:
 >>b73.all.6_38.txt generated from 01.1_calculte_TPM.R
 
@@ -63,7 +63,7 @@
 >3. core genes
 >
 >Output:
->>endosperm_specific_genes.txt
+>>endosperm_genes.txt
                  
 
 
