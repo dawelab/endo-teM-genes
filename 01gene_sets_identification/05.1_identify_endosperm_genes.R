@@ -13,7 +13,7 @@ specific$FC<-(specific$maxendo+1)/(specific$max+1)
 specific<-specific[which(specific$maxendo>=20&specific$FC>=5),]%>%
    distinct()
 
-write.csv(specific$b73_gene,"~/Documents/lab/endosperm_specific_genes.txt",quote=F,row.names = F)  
+write.csv(specific$b73_gene,"~/Documents/lab/endosperm_genes.txt",quote=F,row.names = F)  
 
 
 
